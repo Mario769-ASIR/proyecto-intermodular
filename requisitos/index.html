@@ -1,0 +1,1649 @@
+
+<!doctype html>
+<html lang="es" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+        <meta name="author" content="Mario769">
+      
+      
+      
+        <link rel="prev" href="../alcance/">
+      
+      
+        <link rel="next" href="../entorno-tecnologico/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>Requisitos del proyecto - Proyecto Intermodular - ASIR</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    <body dir="ltr">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#requisitos-del-proyecto" class="md-skip">
+          Saltar a contenido
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Cabecera">
+    <a href=".." title="Proyecto Intermodular - ASIR" class="md-header__button md-logo" aria-label="Proyecto Intermodular - ASIR" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Proyecto Intermodular - ASIR
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Requisitos del proyecto
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Búsqueda" placeholder="Búsqueda" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Buscar">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Limpiar" aria-label="Limpiar" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Inicializando búsqueda
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navegación" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="Proyecto Intermodular - ASIR" class="md-nav__button md-logo" aria-label="Proyecto Intermodular - ASIR" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Proyecto Intermodular - ASIR
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Inicio
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../reto/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Caracterización del reto
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../contexto/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Análisis del contexto
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../alcance/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Alcance del proyecto
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Requisitos del proyecto
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Requisitos del proyecto
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Tabla de contenidos">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Tabla de contenidos
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#requisitos-funcionales-rf" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Requisitos funcionales (RF)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#clasificacion-de-prioridades" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Clasificación de prioridades
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#requisitos-no-funcionales-rnf" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Requisitos no funcionales (RNF)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#requisitos-del-negocio-rn" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Requisitos del negocio (RN)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#requisitos-especificos-por-modulos-de-asir" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Requisitos específicos por módulos de ASIR
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Requisitos específicos por módulos de ASIR">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#asgbd-administracion-de-sistemas-gestores-de-bases-de-datos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ASGBD - Administración de Sistemas Gestores de Bases de Datos
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#aso-administracion-de-sistemas-operativos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ASO - Administración de Sistemas Operativos
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#iaw-implantacion-de-aplicaciones-web" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        IAW - Implantación de Aplicaciones Web
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#servicios-de-red-e-internet" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Servicios de Red e Internet
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#seguridad-y-alta-disponibilidad" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Seguridad y Alta Disponibilidad
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#matriz-de-trazabilidad-de-requisitos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Matriz de trazabilidad de requisitos
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#conclusion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Conclusión
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../entorno-tecnologico/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Entorno tecnológico
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Tabla de contenidos">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Tabla de contenidos
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#requisitos-funcionales-rf" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Requisitos funcionales (RF)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#clasificacion-de-prioridades" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Clasificación de prioridades
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#requisitos-no-funcionales-rnf" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Requisitos no funcionales (RNF)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#requisitos-del-negocio-rn" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Requisitos del negocio (RN)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#requisitos-especificos-por-modulos-de-asir" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Requisitos específicos por módulos de ASIR
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Requisitos específicos por módulos de ASIR">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#asgbd-administracion-de-sistemas-gestores-de-bases-de-datos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ASGBD - Administración de Sistemas Gestores de Bases de Datos
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#aso-administracion-de-sistemas-operativos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ASO - Administración de Sistemas Operativos
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#iaw-implantacion-de-aplicaciones-web" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        IAW - Implantación de Aplicaciones Web
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#servicios-de-red-e-internet" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Servicios de Red e Internet
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#seguridad-y-alta-disponibilidad" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Seguridad y Alta Disponibilidad
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#matriz-de-trazabilidad-de-requisitos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Matriz de trazabilidad de requisitos
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#conclusion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Conclusión
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="requisitos-del-proyecto">Requisitos del proyecto</h1>
+<h2 id="requisitos-funcionales-rf">Requisitos funcionales (RF)</h2>
+<p>Los requisitos funcionales definen las funcionalidades que deberá proporcionar la plataforma AulaIT.</p>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Descripción</th>
+<th>Prioridad</th>
+<th>Estado</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>RF-001</td>
+<td>Permitir el inicio de sesión de los usuarios.</td>
+<td>Alta</td>
+<td>Planificado</td>
+</tr>
+<tr>
+<td>RF-002</td>
+<td>Gestionar usuarios, roles y permisos.</td>
+<td>Alta</td>
+<td>Planificado</td>
+</tr>
+<tr>
+<td>RF-003</td>
+<td>Gestionar aulas y grupos de alumnos.</td>
+<td>Alta</td>
+<td>Planificado</td>
+</tr>
+<tr>
+<td>RF-004</td>
+<td>Registrar y gestionar los ordenadores del centro.</td>
+<td>Alta</td>
+<td>Planificado</td>
+</tr>
+<tr>
+<td>RF-005</td>
+<td>Monitorizar el estado y la conectividad de los equipos.</td>
+<td>Alta</td>
+<td>Planificado</td>
+</tr>
+<tr>
+<td>RF-006</td>
+<td>Obtener información técnica mediante un agente de escritorio.</td>
+<td>Alta</td>
+<td>Planificado</td>
+</tr>
+<tr>
+<td>RF-007</td>
+<td>Detectar y comunicar problemas técnicos automáticamente.</td>
+<td>Alta</td>
+<td>Planificado</td>
+</tr>
+<tr>
+<td>RF-008</td>
+<td>Permitir comunicar incidencias informáticas.</td>
+<td>Alta</td>
+<td>Planificado</td>
+</tr>
+<tr>
+<td>RF-009</td>
+<td>Gestionar el estado y la resolución de incidencias.</td>
+<td>Alta</td>
+<td>Planificado</td>
+</tr>
+<tr>
+<td>RF-010</td>
+<td>Registrar la asistencia de forma semiautomática.</td>
+<td>Alta</td>
+<td>Planificado</td>
+</tr>
+<tr>
+<td>RF-011</td>
+<td>Permitir al profesor confirmar y modificar la asistencia.</td>
+<td>Alta</td>
+<td>Planificado</td>
+</tr>
+<tr>
+<td>RF-012</td>
+<td>Asignar ordenadores y puestos al alumnado.</td>
+<td>Alta</td>
+<td>Planificado</td>
+</tr>
+<tr>
+<td>RF-013</td>
+<td>Registrar el uso de portátiles personales.</td>
+<td>Alta</td>
+<td>Planificado</td>
+</tr>
+<tr>
+<td>RF-014</td>
+<td>Solicitar y autorizar préstamos o traslados de equipos.</td>
+<td>Alta</td>
+<td>Planificado</td>
+</tr>
+<tr>
+<td>RF-015</td>
+<td>Enviar mensajes desde el panel del profesor a los equipos del aula.</td>
+<td>Media</td>
+<td>Planificado</td>
+</tr>
+<tr>
+<td>RF-016</td>
+<td>Consultar estadísticas según los permisos del usuario.</td>
+<td>Media</td>
+<td>Planificado</td>
+</tr>
+<tr>
+<td>RF-017</td>
+<td>Visualizar la distribución y el estado de los equipos del aula.</td>
+<td>Media</td>
+<td>Planificado</td>
+</tr>
+<tr>
+<td>RF-018</td>
+<td>Gestionar y consultar el calendario de exámenes.</td>
+<td>Baja</td>
+<td>Opcional</td>
+</tr>
+<tr>
+<td>RF-019</td>
+<td>Consultar horarios y cambios de aula.</td>
+<td>Baja</td>
+<td>Opcional</td>
+</tr>
+<tr>
+<td>RF-020</td>
+<td>Publicar avisos y ausencias del profesorado.</td>
+<td>Baja</td>
+<td>Opcional</td>
+</tr>
+</tbody>
+</table>
+<h2 id="clasificacion-de-prioridades">Clasificación de prioridades</h2>
+<ul>
+<li>Alta: funcionalidades fundamentales del proyecto.</li>
+<li>Media: funcionalidades complementarias.</li>
+<li>Baja: ampliaciones que dependerán del tiempo disponible.</li>
+</ul>
+<p>Los requisitos podrán modificarse durante el desarrollo del proyecto.</p>
+<h2 id="requisitos-no-funcionales-rnf">Requisitos no funcionales (RNF)</h2>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Descripción</th>
+<th>Prioridad</th>
+<th>Estado</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>RNF-001</td>
+<td>Proteger las comunicaciones mediante HTTPS.</td>
+<td>Alta</td>
+<td>Planificado</td>
+</tr>
+<tr>
+<td>RNF-002</td>
+<td>Almacenar las contraseñas mediante algoritmos de hash seguros.</td>
+<td>Alta</td>
+<td>Planificado</td>
+</tr>
+<tr>
+<td>RNF-003</td>
+<td>Restringir el acceso a la información según los roles y permisos.</td>
+<td>Alta</td>
+<td>Planificado</td>
+</tr>
+<tr>
+<td>RNF-004</td>
+<td>Realizar copias de seguridad automáticas diariamente.</td>
+<td>Alta</td>
+<td>Planificado</td>
+</tr>
+<tr>
+<td>RNF-005</td>
+<td>Permitir la restauración de los datos ante fallos.</td>
+<td>Alta</td>
+<td>Planificado</td>
+</tr>
+<tr>
+<td>RNF-006</td>
+<td>Disponer de una interfaz adaptable a ordenadores, móviles y tabletas.</td>
+<td>Alta</td>
+<td>Planificado</td>
+</tr>
+<tr>
+<td>RNF-007</td>
+<td>Mantener un tiempo de respuesta inferior a 2 segundos en operaciones habituales bajo condiciones normales de prueba.</td>
+<td>Media</td>
+<td>Planificado</td>
+</tr>
+<tr>
+<td>RNF-008</td>
+<td>Permitir la incorporación de nuevos módulos y funcionalidades.</td>
+<td>Alta</td>
+<td>Planificado</td>
+</tr>
+<tr>
+<td>RNF-009</td>
+<td>Proteger la privacidad de los usuarios y respetar el RGPD.</td>
+<td>Alta</td>
+<td>Planificado</td>
+</tr>
+<tr>
+<td>RNF-010</td>
+<td>Registrar las operaciones administrativas importantes.</td>
+<td>Alta</td>
+<td>Planificado</td>
+</tr>
+<tr>
+<td>RNF-011</td>
+<td>Minimizar el consumo de recursos del agente de escritorio.</td>
+<td>Media</td>
+<td>Planificado</td>
+</tr>
+<tr>
+<td>RNF-012</td>
+<td>Reiniciar automáticamente los servicios ante determinados fallos.</td>
+<td>Alta</td>
+<td>Planificado</td>
+</tr>
+<tr>
+<td>RNF-013</td>
+<td>Facilitar la instalación y actualización mediante Docker Compose.</td>
+<td>Alta</td>
+<td>Planificado</td>
+</tr>
+<tr>
+<td>RNF-014</td>
+<td>Disponer de una interfaz intuitiva y accesible.</td>
+<td>Alta</td>
+<td>Planificado</td>
+</tr>
+</tbody>
+</table>
+<h2 id="requisitos-del-negocio-rn">Requisitos del negocio (RN)</h2>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Descripción</th>
+<th>Estado</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>RN-001</td>
+<td>Reducir el tiempo dedicado al control de asistencia.</td>
+<td>Planificado</td>
+</tr>
+<tr>
+<td>RN-002</td>
+<td>Mejorar la gestión de los recursos informáticos del centro.</td>
+<td>Planificado</td>
+</tr>
+<tr>
+<td>RN-003</td>
+<td>Centralizar la comunicación de incidencias informáticas.</td>
+<td>Planificado</td>
+</tr>
+<tr>
+<td>RN-004</td>
+<td>Facilitar la comunicación entre profesorado y alumnado.</td>
+<td>Planificado</td>
+</tr>
+<tr>
+<td>RN-005</td>
+<td>Mejorar el seguimiento de los préstamos y traslados de equipos.</td>
+<td>Planificado</td>
+</tr>
+<tr>
+<td>RN-006</td>
+<td>Facilitar la toma de decisiones mediante estadísticas.</td>
+<td>Planificado</td>
+</tr>
+<tr>
+<td>RN-007</td>
+<td>Reducir el tiempo de detección y resolución de problemas técnicos.</td>
+<td>Planificado</td>
+</tr>
+<tr>
+<td>RN-008</td>
+<td>Reducir la dependencia de procedimientos manuales.</td>
+<td>Planificado</td>
+</tr>
+<tr>
+<td>RN-009</td>
+<td>Mantener un coste económico reducido mediante software libre y gratuito.</td>
+<td>Planificado</td>
+</tr>
+<tr>
+<td>RN-010</td>
+<td>Proteger la información personal de los usuarios del centro.</td>
+<td>Planificado</td>
+</tr>
+<tr>
+<td>RN-011</td>
+<td>Facilitar la organización y digitalización de las aulas informáticas.</td>
+<td>Planificado</td>
+</tr>
+</tbody>
+</table>
+<h2 id="requisitos-especificos-por-modulos-de-asir">Requisitos específicos por módulos de ASIR</h2>
+<h3 id="asgbd-administracion-de-sistemas-gestores-de-bases-de-datos">ASGBD - Administración de Sistemas Gestores de Bases de Datos</h3>
+<ul>
+<li>Instalación y configuración de MariaDB.</li>
+<li>Diseño del modelo entidad-relación.</li>
+<li>Creación de tablas, relaciones y consultas SQL.</li>
+<li>Administración de usuarios y permisos.</li>
+<li>Copias de seguridad y restauración de bases de datos.</li>
+<li>Optimización de consultas.</li>
+</ul>
+<h3 id="aso-administracion-de-sistemas-operativos">ASO - Administración de Sistemas Operativos</h3>
+<ul>
+<li>Instalación y administración de Debian.</li>
+<li>Administración de usuarios y permisos.</li>
+<li>Gestión de procesos y servicios.</li>
+<li>Automatización mediante scripts.</li>
+<li>Administración de contenedores Docker.</li>
+<li>Desarrollo e instalación del agente de escritorio.</li>
+</ul>
+<h3 id="iaw-implantacion-de-aplicaciones-web">IAW - Implantación de Aplicaciones Web</h3>
+<ul>
+<li>Desarrollo e implantación de AulaIT.</li>
+<li>Configuración del servidor web Nginx.</li>
+<li>Desarrollo de una API mediante FastAPI.</li>
+<li>Conexión de la aplicación con MariaDB.</li>
+<li>Gestión de sesiones y autenticación.</li>
+<li>Diseño de una interfaz web adaptable.</li>
+</ul>
+<h3 id="servicios-de-red-e-internet">Servicios de Red e Internet</h3>
+<ul>
+<li>Configuración de la red del laboratorio.</li>
+<li>Configuración de servicios DNS.</li>
+<li>Administración remota mediante SSH.</li>
+<li>Configuración de HTTP y HTTPS.</li>
+<li>Comunicación entre los agentes y el servidor.</li>
+<li>Configuración del proxy inverso.</li>
+</ul>
+<h3 id="seguridad-y-alta-disponibilidad">Seguridad y Alta Disponibilidad</h3>
+<ul>
+<li>Configuración del firewall.</li>
+<li>Cifrado de las comunicaciones.</li>
+<li>Control de acceso mediante roles.</li>
+<li>Monitorización de servicios y equipos.</li>
+<li>Automatización de copias de seguridad.</li>
+<li>Recuperación de servicios ante fallos.</li>
+<li>Registro y auditoría de operaciones.</li>
+<li>Protección de los datos personales.</li>
+</ul>
+<h2 id="matriz-de-trazabilidad-de-requisitos">Matriz de trazabilidad de requisitos</h2>
+<p>La siguiente matriz relaciona los requisitos de AulaIT con los módulos profesionales del ciclo de ASIR.</p>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Descripción</th>
+<th>Tipo</th>
+<th>ASGBD</th>
+<th>ASO</th>
+<th>IAW</th>
+<th>Serv. Red</th>
+<th>Seguridad</th>
+<th>Estado</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>RF-001</td>
+<td>Inicio de sesión</td>
+<td>RF</td>
+<td>✓</td>
+<td>-</td>
+<td>✓</td>
+<td>-</td>
+<td>✓</td>
+<td>Planificado</td>
+</tr>
+<tr>
+<td>RF-002</td>
+<td>Usuarios y permisos</td>
+<td>RF</td>
+<td>✓</td>
+<td>✓</td>
+<td>✓</td>
+<td>-</td>
+<td>✓</td>
+<td>Planificado</td>
+</tr>
+<tr>
+<td>RF-003</td>
+<td>Gestión de aulas</td>
+<td>RF</td>
+<td>✓</td>
+<td>-</td>
+<td>✓</td>
+<td>-</td>
+<td>-</td>
+<td>Planificado</td>
+</tr>
+<tr>
+<td>RF-004</td>
+<td>Inventario de equipos</td>
+<td>RF</td>
+<td>✓</td>
+<td>✓</td>
+<td>✓</td>
+<td>-</td>
+<td>-</td>
+<td>Planificado</td>
+</tr>
+<tr>
+<td>RF-005</td>
+<td>Monitorización</td>
+<td>RF</td>
+<td>✓</td>
+<td>✓</td>
+<td>✓</td>
+<td>✓</td>
+<td>✓</td>
+<td>Planificado</td>
+</tr>
+<tr>
+<td>RF-006</td>
+<td>Agente de escritorio</td>
+<td>RF</td>
+<td>-</td>
+<td>✓</td>
+<td>✓</td>
+<td>✓</td>
+<td>✓</td>
+<td>Planificado</td>
+</tr>
+<tr>
+<td>RF-007</td>
+<td>Diagnóstico automático</td>
+<td>RF</td>
+<td>✓</td>
+<td>✓</td>
+<td>-</td>
+<td>✓</td>
+<td>✓</td>
+<td>Planificado</td>
+</tr>
+<tr>
+<td>RF-008</td>
+<td>Comunicar incidencias</td>
+<td>RF</td>
+<td>✓</td>
+<td>-</td>
+<td>✓</td>
+<td>-</td>
+<td>-</td>
+<td>Planificado</td>
+</tr>
+<tr>
+<td>RF-009</td>
+<td>Resolver incidencias</td>
+<td>RF</td>
+<td>✓</td>
+<td>✓</td>
+<td>✓</td>
+<td>-</td>
+<td>-</td>
+<td>Planificado</td>
+</tr>
+<tr>
+<td>RF-010</td>
+<td>Registro de asistencia</td>
+<td>RF</td>
+<td>✓</td>
+<td>-</td>
+<td>✓</td>
+<td>✓</td>
+<td>✓</td>
+<td>Planificado</td>
+</tr>
+<tr>
+<td>RF-011</td>
+<td>Validar asistencia</td>
+<td>RF</td>
+<td>✓</td>
+<td>-</td>
+<td>✓</td>
+<td>-</td>
+<td>✓</td>
+<td>Planificado</td>
+</tr>
+<tr>
+<td>RF-012</td>
+<td>Asignación de puestos</td>
+<td>RF</td>
+<td>✓</td>
+<td>-</td>
+<td>✓</td>
+<td>-</td>
+<td>-</td>
+<td>Planificado</td>
+</tr>
+<tr>
+<td>RF-013</td>
+<td>Portátiles personales</td>
+<td>RF</td>
+<td>✓</td>
+<td>-</td>
+<td>✓</td>
+<td>-</td>
+<td>✓</td>
+<td>Planificado</td>
+</tr>
+<tr>
+<td>RF-014</td>
+<td>Préstamos y traslados</td>
+<td>RF</td>
+<td>✓</td>
+<td>-</td>
+<td>✓</td>
+<td>-</td>
+<td>✓</td>
+<td>Planificado</td>
+</tr>
+<tr>
+<td>RF-015</td>
+<td>Mensajería</td>
+<td>RF</td>
+<td>✓</td>
+<td>✓</td>
+<td>✓</td>
+<td>✓</td>
+<td>✓</td>
+<td>Planificado</td>
+</tr>
+<tr>
+<td>RF-016</td>
+<td>Estadísticas</td>
+<td>RF</td>
+<td>✓</td>
+<td>-</td>
+<td>✓</td>
+<td>-</td>
+<td>✓</td>
+<td>Planificado</td>
+</tr>
+<tr>
+<td>RF-017</td>
+<td>Plano del aula</td>
+<td>RF</td>
+<td>✓</td>
+<td>-</td>
+<td>✓</td>
+<td>-</td>
+<td>-</td>
+<td>Planificado</td>
+</tr>
+<tr>
+<td>RF-018</td>
+<td>Exámenes</td>
+<td>RF</td>
+<td>✓</td>
+<td>-</td>
+<td>✓</td>
+<td>-</td>
+<td>-</td>
+<td>Opcional</td>
+</tr>
+<tr>
+<td>RF-019</td>
+<td>Horarios</td>
+<td>RF</td>
+<td>✓</td>
+<td>-</td>
+<td>✓</td>
+<td>-</td>
+<td>-</td>
+<td>Opcional</td>
+</tr>
+<tr>
+<td>RF-020</td>
+<td>Avisos del profesorado</td>
+<td>RF</td>
+<td>✓</td>
+<td>-</td>
+<td>✓</td>
+<td>-</td>
+<td>✓</td>
+<td>Opcional</td>
+</tr>
+<tr>
+<td>RNF-001</td>
+<td>HTTPS</td>
+<td>RNF</td>
+<td>-</td>
+<td>-</td>
+<td>✓</td>
+<td>✓</td>
+<td>✓</td>
+<td>Planificado</td>
+</tr>
+<tr>
+<td>RNF-002</td>
+<td>Hash de contraseñas</td>
+<td>RNF</td>
+<td>✓</td>
+<td>-</td>
+<td>✓</td>
+<td>-</td>
+<td>✓</td>
+<td>Planificado</td>
+</tr>
+<tr>
+<td>RNF-003</td>
+<td>Control de acceso</td>
+<td>RNF</td>
+<td>✓</td>
+<td>✓</td>
+<td>✓</td>
+<td>-</td>
+<td>✓</td>
+<td>Planificado</td>
+</tr>
+<tr>
+<td>RNF-004</td>
+<td>Copias automáticas</td>
+<td>RNF</td>
+<td>✓</td>
+<td>✓</td>
+<td>-</td>
+<td>-</td>
+<td>✓</td>
+<td>Planificado</td>
+</tr>
+<tr>
+<td>RNF-005</td>
+<td>Restauración de datos</td>
+<td>RNF</td>
+<td>✓</td>
+<td>✓</td>
+<td>-</td>
+<td>-</td>
+<td>✓</td>
+<td>Planificado</td>
+</tr>
+<tr>
+<td>RNF-006</td>
+<td>Diseño adaptable</td>
+<td>RNF</td>
+<td>-</td>
+<td>-</td>
+<td>✓</td>
+<td>-</td>
+<td>-</td>
+<td>Planificado</td>
+</tr>
+<tr>
+<td>RNF-007</td>
+<td>Rendimiento</td>
+<td>RNF</td>
+<td>✓</td>
+<td>✓</td>
+<td>✓</td>
+<td>✓</td>
+<td>-</td>
+<td>Planificado</td>
+</tr>
+<tr>
+<td>RNF-008</td>
+<td>Modularidad</td>
+<td>RNF</td>
+<td>-</td>
+<td>✓</td>
+<td>✓</td>
+<td>-</td>
+<td>-</td>
+<td>Planificado</td>
+</tr>
+<tr>
+<td>RNF-009</td>
+<td>Privacidad y RGPD</td>
+<td>RNF</td>
+<td>✓</td>
+<td>-</td>
+<td>✓</td>
+<td>-</td>
+<td>✓</td>
+<td>Planificado</td>
+</tr>
+<tr>
+<td>RNF-010</td>
+<td>Auditoría</td>
+<td>RNF</td>
+<td>✓</td>
+<td>✓</td>
+<td>✓</td>
+<td>-</td>
+<td>✓</td>
+<td>Planificado</td>
+</tr>
+<tr>
+<td>RNF-011</td>
+<td>Consumo de recursos</td>
+<td>RNF</td>
+<td>-</td>
+<td>✓</td>
+<td>-</td>
+<td>✓</td>
+<td>-</td>
+<td>Planificado</td>
+</tr>
+<tr>
+<td>RNF-012</td>
+<td>Recuperación de servicios</td>
+<td>RNF</td>
+<td>-</td>
+<td>✓</td>
+<td>-</td>
+<td>-</td>
+<td>✓</td>
+<td>Planificado</td>
+</tr>
+<tr>
+<td>RNF-013</td>
+<td>Despliegue con Docker</td>
+<td>RNF</td>
+<td>-</td>
+<td>✓</td>
+<td>✓</td>
+<td>✓</td>
+<td>-</td>
+<td>Planificado</td>
+</tr>
+<tr>
+<td>RNF-014</td>
+<td>Usabilidad y accesibilidad</td>
+<td>RNF</td>
+<td>-</td>
+<td>-</td>
+<td>✓</td>
+<td>-</td>
+<td>-</td>
+<td>Planificado</td>
+</tr>
+<tr>
+<td>RN-001</td>
+<td>Agilizar la asistencia</td>
+<td>RN</td>
+<td>✓</td>
+<td>-</td>
+<td>✓</td>
+<td>-</td>
+<td>-</td>
+<td>Planificado</td>
+</tr>
+<tr>
+<td>RN-002</td>
+<td>Gestionar recursos</td>
+<td>RN</td>
+<td>✓</td>
+<td>✓</td>
+<td>✓</td>
+<td>-</td>
+<td>-</td>
+<td>Planificado</td>
+</tr>
+<tr>
+<td>RN-003</td>
+<td>Centralizar incidencias</td>
+<td>RN</td>
+<td>✓</td>
+<td>-</td>
+<td>✓</td>
+<td>-</td>
+<td>-</td>
+<td>Planificado</td>
+</tr>
+<tr>
+<td>RN-004</td>
+<td>Mejorar la comunicación</td>
+<td>RN</td>
+<td>-</td>
+<td>-</td>
+<td>✓</td>
+<td>✓</td>
+<td>-</td>
+<td>Planificado</td>
+</tr>
+<tr>
+<td>RN-005</td>
+<td>Gestionar préstamos</td>
+<td>RN</td>
+<td>✓</td>
+<td>-</td>
+<td>✓</td>
+<td>-</td>
+<td>-</td>
+<td>Planificado</td>
+</tr>
+<tr>
+<td>RN-006</td>
+<td>Facilitar decisiones</td>
+<td>RN</td>
+<td>✓</td>
+<td>-</td>
+<td>✓</td>
+<td>-</td>
+<td>-</td>
+<td>Planificado</td>
+</tr>
+<tr>
+<td>RN-007</td>
+<td>Detectar averías</td>
+<td>RN</td>
+<td>-</td>
+<td>✓</td>
+<td>-</td>
+<td>✓</td>
+<td>✓</td>
+<td>Planificado</td>
+</tr>
+<tr>
+<td>RN-008</td>
+<td>Reducir tareas manuales</td>
+<td>RN</td>
+<td>-</td>
+<td>✓</td>
+<td>✓</td>
+<td>-</td>
+<td>-</td>
+<td>Planificado</td>
+</tr>
+<tr>
+<td>RN-009</td>
+<td>Reducir costes</td>
+<td>RN</td>
+<td>✓</td>
+<td>✓</td>
+<td>✓</td>
+<td>✓</td>
+<td>-</td>
+<td>Planificado</td>
+</tr>
+<tr>
+<td>RN-010</td>
+<td>Proteger los datos</td>
+<td>RN</td>
+<td>✓</td>
+<td>✓</td>
+<td>✓</td>
+<td>✓</td>
+<td>✓</td>
+<td>Planificado</td>
+</tr>
+<tr>
+<td>RN-011</td>
+<td>Digitalizar las aulas</td>
+<td>RN</td>
+<td>✓</td>
+<td>✓</td>
+<td>✓</td>
+<td>✓</td>
+<td>✓</td>
+<td>Planificado</td>
+</tr>
+</tbody>
+</table>
+<h2 id="conclusion">Conclusión</h2>
+<p>La matriz permite comprobar que AulaIT contempla competencias de los cinco módulos profesionales de ASIR.</p>
+<p>Los requisitos se encuentran en fase de planificación. Su cumplimiento se verificará mediante pruebas y evidencias durante el desarrollo del proyecto.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": [], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copiado al portapapeles", "clipboard.copy": "Copiar al portapapeles", "search.result.more.one": "1 m\u00e1s en esta p\u00e1gina", "search.result.more.other": "# m\u00e1s en esta p\u00e1gina", "search.result.none": "No se encontraron documentos", "search.result.one": "1 documento encontrado", "search.result.other": "# documentos encontrados", "search.result.placeholder": "Teclee para comenzar b\u00fasqueda", "search.result.term.missing": "Falta", "select.version": "Seleccionar versi\u00f3n"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+    
+  </body>
+</html>
