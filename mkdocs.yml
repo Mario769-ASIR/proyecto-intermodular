@@ -1,0 +1,9 @@
+site_name: Proyecto Intermodular - ASIR
+site_author: Mario769
+
+theme:
+  name: material
+  language: es
+
+nav:
+  - Inicio: index.md
