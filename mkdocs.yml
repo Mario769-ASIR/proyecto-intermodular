@@ -7,3 +7,8 @@ theme:
 
 nav:
   - Inicio: index.md
+  - Caracterización del reto: reto.md
+  - Análisis del contexto: contexto.md
+  - Alcance del proyecto: alcance.md
+  - Requisitos del proyecto: requisitos.md
+  - Entorno tecnológico: entorno-tecnologico.md
